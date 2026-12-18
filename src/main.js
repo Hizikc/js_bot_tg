@@ -1,6 +1,11 @@
 import { Bot } from 'grammy';
+import { SocksProxyAgent } from 'socks-proxy-agent';
 import { token } from './config.js';
 
-const bot = new Bot(token);
+const botConfig = token.proxyUrl
+    ? { client: { baseFetchConfig: { agent: new SocksProxyAgent(proxyUrl) } } }
+    : {};
 
-bot.start
+const bot = new Bot(token, botConfig);
+
+bot.start()

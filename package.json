@@ -9,6 +9,7 @@
   "keywords": [],
   "type": "module",
   "dependencies": {
-    "grammy": "^1.48.0"
+    "grammy": "^1.48.0",
+    "socks-proxy-agent": "^10.1.0"
   }
 }
