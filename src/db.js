@@ -21,3 +21,21 @@ export function addTask(url, domain, status = 'pending') {
     const stmt = db.prepare(`INSERT INTO tasks (${fields.join(', ')}) VALUES (?, ?, ?)`);
     stmt.run(url, domain, status);
 }
+
+const errrorColumns = [
+    'id INTEGER PRIMARY KEY AUTOINCREMENT',
+    'url TEXT',
+    'time TEXT',
+];
+
+db.exec(`CREATE TABLE IF NOT EXISTS errors (${errrorColumns.join(', ')})`);
+
+export function addError(url) {
+    const fields = [
+        'url',
+        'time',
+    ];
+
+    const stmt = db.prepare(`INSERT INTO errors (${fields.join(', ')}) VALUES (?, ?)`);
+    stmt.run(url, new Date().toLocaleDateString());
+}
