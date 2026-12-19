@@ -1,5 +1,13 @@
+import { addTask } from "./db.js";
+
 export function setupHandlers(bot) {
     bot.command('start', (ctx) => {
         ctx.reply('bot starting.');
     });
+
+    bot.on('message:text', (ctx) => {
+        const url = ctx.message.text.trim();
+        const domain = new URL(url).hostname;
+        addTask(url, domain);
+    })
 }

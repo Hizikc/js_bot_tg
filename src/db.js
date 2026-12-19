@@ -10,3 +10,14 @@ const columns = [
 ];
 
 db.exec(`CREATE TABLE IF NOT EXISTS tasks (${columns.join(', ')})`);
+
+export function addTask(url, domain, status = 'pending') {
+    const fields = [
+        'url',
+        'domain',
+        'status',
+    ];
+
+    const stmt = db.prepare(`INSERT INTO tasks (${fields.join(', ')}) VALUES (?, ?, ?)`);
+    stmt.run(url, domain, status);
+}
