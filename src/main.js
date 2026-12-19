@@ -9,5 +9,6 @@ const botConfig = token.proxyUrl
 
 const bot = new Bot(token.token, botConfig);
 
+import './db.js';
 setupHandlers(bot);
 bot.start();
