@@ -1,4 +1,7 @@
 export const token = {
-    token: process.env.BOT_TOKEN,
-    proxyUrl: process.env.PROXY_URL,
+    token: process.env.BOT_TOKEN
+};
+
+export const proxyUrl = {
+    proxyUrl: process.env.PROXY_URL
 };
