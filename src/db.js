@@ -7,6 +7,7 @@ const columns = [
     'url TEXT',
     'domain TEXT',
     'status TEXT',
+    'file TEXT',
 ];
 
 db.exec(`CREATE TABLE IF NOT EXISTS tasks (${columns.join(', ')})`);
