@@ -22,7 +22,8 @@ if tasks:
     with yt_dlp.YoutubeDL(ydl_opts) as ydl:
         for task_id, url in tasks:
             try:
-                ydl.download([url])
-                mark_done(task_id)
+                info = ydl.extract_info(url, download=True)
+                filepath = ydl.prepare_filename(info)
+                mark_done(task_id, filepath)
             except Exception as e:
                 print(f'Ошибка на задаче #{task_id}: {e}')
