@@ -1,6 +1,8 @@
 node_modules/
+__pycache__/
+.vscode/
+.venv/
+temp/
 .env
 folders.json
-.vscode/
 *.db
-.venv/
