@@ -1,5 +1,6 @@
-import { exec } from 'node:child_process';
+import { execFile } from 'node:child_process';
 import { addTask } from './db.js';
+import { sortFiles } from './downloader.js';
 
 export function setupHandlers(bot) {
     bot.command('start', (ctx) => {
@@ -11,7 +12,11 @@ export function setupHandlers(bot) {
         const domain = new URL(url).hostname;
         addTask(url, domain);
 
-        exec('.venv\\Scripts\\python.exe src/download.py');
+        const child = execFile('.venv\\Scripts\\python.exe', ['src/download.py'], { windowsHide: true }, () => {
             sortFiles();
+        });
+
+        child.stdout.pipe(process.stdout);
+        child.stderr.pipe(process.stderr);
     });
 }
