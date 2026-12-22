@@ -12,5 +12,6 @@ export function setupHandlers(bot) {
         addTask(url, domain);
 
         exec('.venv\\Scripts\\python.exe src/downloand.py');
+            sortFiles();
     });
 }
