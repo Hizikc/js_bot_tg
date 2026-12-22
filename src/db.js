@@ -40,3 +40,11 @@ export function addError(url) {
     const stmt = db.prepare(`INSERT INTO errors (${fields.join(', ')}) VALUES (?, ?)`);
     stmt.run(url, new Date().toLocaleDateString());
 }
+
+export function getDownloadedTasks() {
+    return db.prepare("SELECT id, domain, file FROM tasks WHERE status = 'downloaded'").all();
+}
+
+export function markDone(id) {
+    db.prepare("UPDATE tasks SET status = 'done' WHERE id = ?").run(id);
+}
