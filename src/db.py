@@ -1,6 +1,6 @@
 import sqlite3
 
-conn = sqlite3.connect('queue.db')
+conn = sqlite3.connect('queue.db', timeout=10)
 cursor = conn.cursor()
 
 def get_pending():
