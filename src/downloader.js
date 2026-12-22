@@ -1,6 +1,6 @@
 import { mkdirSync, renameSync } from 'node:fs';
 import { join, basename } from 'node:path';
-import { folders } from './config';
+import { folders } from './config.js';
 
 export function sortFile(filePath, domain) {
     const clearDomain = domain.replace(/^www\./, '');
