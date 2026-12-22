@@ -11,7 +11,7 @@ export function setupHandlers(bot) {
         const domain = new URL(url).hostname;
         addTask(url, domain);
 
-        exec('.venv\\Scripts\\python.exe src/downloand.py');
+        exec('.venv\\Scripts\\python.exe src/download.py');
             sortFiles();
     });
 }
