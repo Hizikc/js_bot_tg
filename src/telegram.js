@@ -3,7 +3,7 @@ import { addTask } from './db.js';
 
 export function setupHandlers(bot) {
     bot.command('start', (ctx) => {
-        ctx.reply('На связи.');
+        ctx.reply('online bot');
     });
 
     bot.on('message:text', (ctx) => {
