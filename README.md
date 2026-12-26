@@ -1,7 +1,10 @@
 # name
 
-### Русский &bull; [English](./README.en.md)
+<h3> 
 
+Русский &bull; [English](./README.en.md) &bull; [Română](./README.ro.md)
+
+</h3>
 
 ## Описание 
 
