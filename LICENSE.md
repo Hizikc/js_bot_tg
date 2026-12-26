@@ -1,6 +1,6 @@
 # PolyForm Noncommercial License 1.0.0
 
-Required Notice: Copyright (c) 2026 hizikc (https://github.com/Hizikc)
+Required Notice: Copyright (c) 2026 [Hizikc](https://github.com/Hizikc)
 
 <https://polyformproject.org/licenses/noncommercial/1.0.0>
 
