@@ -1,9 +1,7 @@
 # name
 
-### [Русский](./README.md) &bull; English
+<h3> 
 
+[Русский](./README.md) &bull; English &bull; [Română](./README.ro.md)
 
-# Описание 
-
-###  `yt-dlp`
-
+</h3>
