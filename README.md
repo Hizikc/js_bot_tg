@@ -82,10 +82,10 @@
 Для запуска установите пакеты командами:
 
 ```pwsh
-    npm install
+npm install
 ```
 ```pwsh
-    pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 </h3>
 <h3>
